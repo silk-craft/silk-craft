@@ -5,13 +5,14 @@
 	"name": "silk-craft",
 	"description": "This is an example description! Tell everyone what your mod is about!",
 	"authors": [
-		"Me!"
+		"12wum21",
+		"PadjokeJ"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/silk-craft/silk-craft"
 	},
-	"license": "CC0-1.0",
+	"license": "code: AGPL-3.0-or-later, assets: ARR",
 	"icon": "assets/silk-craft/icon.png",
 	"environment": "*",
 	"entrypoints": {

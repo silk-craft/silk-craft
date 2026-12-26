@@ -8,7 +8,10 @@ import net.minecraft.world.item.Item;
 import org.silkcraft.SilkCraft;
 
 import java.util.function.Function;
-
+/// SPDX-FileCopyrightText: PadjokeJ
+/// SPDX-FileContributor: PadjokeJ
+///
+/// SPDX-License-Identifier: AGPL-3.0-or-later
 public final class Items {
     public static final Item MEMORY_LOCKET = register(create("memory_locket"), new Item.Properties());
     public static final Item STRAIGHT_PIN = register(create("straight_pin"), new Item.Properties().stacksTo(1));
