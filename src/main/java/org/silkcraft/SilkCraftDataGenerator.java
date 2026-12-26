@@ -14,7 +14,7 @@ public class SilkCraftDataGenerator implements DataGeneratorEntrypoint {
     @Override
     public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
         FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
-		
+
         pack.addProvider(ModelProvider::new);
 
         pack.addProvider(EnglishProvider::new);
