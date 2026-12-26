@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: PadjokeJ
+// SPDX-FileContributor: PadjokeJ
+//
+// SPDX-License-Identifier: AGPL-3.0-or-later
 package org.silkcraft;
 
 import net.fabricmc.api.ModInitializer;
